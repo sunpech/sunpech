@@ -8,11 +8,13 @@ I have projects in Perl, PHP, ASP, ASP.net, VB, C#, mySQL, PostgreSQL, MSSQL, Ru
 
 ## 📊 Github Stats
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=sunpech&theme=transparent)
+<p align="left">
+  <img src="https://img.shields.io/github/stars/sunpech?style=flat-square&color=58a6ff&labelColor=161b22" />
+  <img src="https://img.shields.io/badge/Commits-1.4k-58a6ff?style=flat-square&labelColor=161b22" />
+  <img src="https://img.shields.io/badge/PRs-53-58a6ff?style=flat-square&labelColor=161b22" />
+</p>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sunpech&theme=transparent" />
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sunpech&theme=transparent)
-
-[![Contribution Stats](https://github-contribution-stats.vercel.app/api/?username=sunpech)](https://github.com/LordDashMe/github-contribution-stats/)
 
 
 ## 📝 Latest Blog Posts
