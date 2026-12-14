@@ -12,7 +12,7 @@ I have projects in Perl, PHP, ASP, ASP.net, VB, C#, mySQL, PostgreSQL, MSSQL, Ru
 
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sunpech&theme=transparent)
 
-![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sunpech&height=200&days=90&hide_border=true&bg_color=00000000&color=58a6ff&line=58a6ff&point=58a6ff&area=true)
+[![Contribution Stats](https://github-contribution-stats.vercel.app/api/?username=sunpech)](https://github.com/LordDashMe/github-contribution-stats/)
 
 
 ## 📝 Latest Blog Posts
