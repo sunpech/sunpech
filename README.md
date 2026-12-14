@@ -6,10 +6,6 @@ I enjoy coding, blogging, photography, homelabbing, and playing with LLMs. I hav
 
 I have projects in Perl, PHP, ASP, ASP.net, VB, C#, mySQL, PostgreSQL, MSSQL, Ruby on Rails, and Jekyll. I contibute to open source projects where I can. Many of my websites and projects are built with [Hugo](https://gohugo.io/), [Github](https://github.com) and [Cloudflare Pages](https://pages.cloudflare.com/).
 
-[![Development](https://skillicons.dev/icons?i=bootstrap,cs,css,dotnet,git,go,html,md,mysql,perl,postgres,php,rails,ruby)](https://skillicons.dev)
-
-[![Software](https://skillicons.dev/icons?i=apple,bitbucket,cloudflare,discord,github,linux,netlify,ps,ubuntu,visualstudio,vscode,windows)](https://skillicons.dev)
-
 ## 📊 Github Stats
 
 ![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=sunpech&theme=transparent)
