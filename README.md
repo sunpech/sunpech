@@ -16,9 +16,6 @@ I have projects in Perl, PHP, ASP, ASP.net, VB, C#, mySQL, PostgreSQL, MSSQL, Ru
 
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sunpech&theme=transparent)
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=sunpech&show_icons=true&theme=tokyonight)
-
-
 ## 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
 - [San Diego Comic Con 2026](https://sunpech.com/posts/2026/08/san-diego-comic-con-2026/)
